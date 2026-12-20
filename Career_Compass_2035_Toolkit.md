@@ -609,15 +609,15 @@ How the modules connect to the 17 UN Sustainable Development Goals (UN, 2015):
 | 1 | No poverty | M4 Investments: stable income for a household |
 | 2 | Zero hunger | M4 Investments: income covers food for the family |
 | 3 | Good health and well-being | M4 Investments: health costs, M5 Management: safe workplace |
-| 4 | Quality education | M6 Leadership: apprenticeships, whole course |
+| 4 | Quality education | Not Matching:  |
 | 5 | Gender equality | M6 Leadership: fair hiring and pay |
 | 6 | Clean water and sanitation | M7 Sustainability: water and wastewater audit |
-| 7 | Affordable and clean energy | M7 Sustainability: energy audit |
-| 8 | Decent work and economic growth | M1, M3, M5: own business, decent jobs |
-| 9 | Industry, innovation and infrastructure | M1, M2: innovation in small trades |
-| 10 | Reduced inequalities | M6: inclusive access |
-| 11 | Sustainable cities and communities | M1, M8: local small businesses |
-| 12 | Responsible consumption and production | M2, M3, M7: repair, reuse, circular economy |
+| 7 | Affordable and clean energy | Not matching |
+| 8 | Decent work and economic growth | Not matching |
+| 9 | Industry, innovation and infrastructure |Not matching  |
+| 10 | Reduced inequalities | Not matching  |
+| 11 | Sustainable cities and communities |Not matching  |
+| 12 | Responsible consumption and production | Not matching  |
 | 13 | Climate action | M7: emissions and efficiency |
 | 14 | Life below water | M7: keeping oil and chemicals out of water |
 | 15 | Life on land | M7: soil and waste handling |
