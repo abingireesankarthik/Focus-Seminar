@@ -31,7 +31,7 @@ comment:  Career Compass 2035 - a career-guidance and entrepreneurship course fo
 <span class="chip">8 modules + capstone</span> <span class="chip">learn at your own pace</span> <span class="chip">17 SDGs connected</span>
 </div>
 
-## Welcome - why this toolkit exists
+## Welcome - why this toolkit exists.
 
 You are learning a vocational skill. That is valuable. But a skill alone does not tell you **how to start a workshop, price a job, find customers or keep a business running**.
 
