@@ -18,7 +18,7 @@ comment:  Career Compass-2035 - a career-guidance and entrepreneurship course fo
 @end
 -->
 
-# Career Compass 2035
+# Career Compass-2035
 
 *From Skills to Startup: an entrepreneurship career pathway for TVET learners*
 
