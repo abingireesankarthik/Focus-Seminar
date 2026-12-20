@@ -4,7 +4,7 @@ email:    your.email@example.org
 version:  0.1.0
 language: en
 narrator: US English Female
-comment:  Career Compass 2035 - a career-guidance and entrepreneurship course for TVET learners. Chapter-based, built on Rauner's Work Process Knowledge and the Novice-Expert paradigm, mapped to EntreComp and the 17 UN Sustainable Development Goals.
+comment:  Career Compass-2035 - a career-guidance and entrepreneurship course for TVET learners. Chapter-based, built on Rauner's Work Process Knowledge and the Novice-Expert paradigm, mapped to EntreComp and the 17 UN Sustainable Development Goals.
 
 @style
 .lia-slide { background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(0,150,136,0.06) 100%); }
