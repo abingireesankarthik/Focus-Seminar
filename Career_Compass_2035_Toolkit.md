@@ -177,9 +177,10 @@ Choose **one** problem from your list. Open LOOPY and draw 4-6 things connected 
 ## 🔗 Rauner link
 
 **Novice level (orientation and overview).** 🧭 You followed the observation sheet.
-🔧 You learned why problems form loops.
 
-🪞 You chose one problem and justified it.
+* 🔧 You learned why problems form loops.
+
+* 🪞 You chose one problem and justified it.
 
 This is the first step from guided action to your own judgement.
 
